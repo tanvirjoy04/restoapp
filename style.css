@@ -1,27 +1,27 @@
-@font-face {
+@font-face{
   font-family: "Inter";
   font-display: swap;
   font-weight: 400;
   src: url("./fonts/Inter-Regular.woff2") format("woff2");
 }
-@font-face {
+@font-face{
   font-family: "Inter";
   font-display: swap;
   font-weight: 600;
   src: url("./fonts/Inter-SemiBold.woff2") format("woff2");
 }
 
-header {
+header{
   background: linear-gradient(to right, #fedd2c, #f9c201);
   height: 80px;
-  & .logo svg {
-  color: #1C1C1C;
-  padding-top: 1.82rem;
-  padding-bottom: 1.809rem;
-  transition: 0.2s ease;
+  & .logo svg{
+    color: #1C1C1C;
+    padding-top: 1.82rem;
+    padding-bottom: 1.809rem;
+    transition: 0.2s ease;
   }
   & svg:hover{
-  color:#FFFFFF;
+    color:#FFFFFF;
   }
   & nav{
     margin-top:-3px;
@@ -35,8 +35,7 @@ header {
   
 }
 
-header .container,
-footer .container {
+:is(header,footer) .container{
   max-width: 1440px;
   margin: 0 auto;
   display: flex;
@@ -49,7 +48,7 @@ main .menu,
 .popular,
 .promotion,
 .events,
-.institution {
+.institution{
   max-width: 1440px;
   margin: 0 auto;
 
@@ -59,41 +58,40 @@ main .menu,
   padding: 0 64px;
 }
 
-.popular-item-4 {
-  & h3 {
+.popular-item-4{
+  & h3{
     letter-spacing: -0.1px;
   }
 
-  & p {
+  & p{
     letter-spacing: 0;
   }
 }
 
 
-main {
+main{
   padding-bottom: 35px;
-  
-  & ul {
+  & ul{
   display: flex;
   justify-content: space-between;
   }
 
-  & a {
-  display: block;
-  position: relative;
-  width: fit-content;
+  & a{
+    display: block;
+    position: relative;
+    width: fit-content;
   }
 
-  & .menu {
-    & p {
-    position: absolute;
-    bottom: -8.5px;
-    left: 16px;
-    letter-spacing:0.5px;
-    color: white;
-    font-weight: 600;
-    font-size: 24px;
-    line-height: 32px;
+  & .menu{
+    & p{
+      position: absolute;
+      bottom: -8.5px;
+      left: 16px;
+      letter-spacing:0.5px;
+      color: white;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 32px;
     }
     
     & ul{
@@ -106,14 +104,11 @@ main {
   }
 }
 
-.cards-img {
+.cards-img{
   margin-bottom: -3px;
 }
 
-.menu a::before,
-.promotion a::before,
-.events a::before,
-.institution a::before {
+:is(.menu,.promotion,.events,.institution) a::before{
   content: "";
   position: absolute;
   bottom: -1px;
@@ -123,7 +118,7 @@ main {
   background: linear-gradient(to top, transparent 1px, rgba(0, 0, 0, 0.5) 1px, transparent);
   border-radius: 20px;
 }
-.title {
+.title{
   font-weight: 600;
   font-size: 40px;
   line-height: 48px;
@@ -171,17 +166,16 @@ main {
   letter-spacing: 0;
 }
 
-header nav,
-footer nav{ 
+:is(header,footer) nav{ 
   & ul{
-  display: flex;
-  align-items: center;
-  font-weight: 600;
-  font-size: 16px;
-  line-height: 24px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
     & a{
-    white-space: nowrap;
-    letter-spacing: 0.01em;
+      white-space: nowrap;
+      letter-spacing: 0.01em;
     }
   }
 
@@ -195,11 +189,11 @@ footer nav{
   }
 }
 
-.call {
+.call{
   display: block;
   font-style: normal;
 }
-.number {
+.number{
   display: block;
   font-weight: 600;
   font-size: 18px;
@@ -214,7 +208,7 @@ footer nav{
   transition: 0.2s ease; 
 }
 
-.time {
+.time{
   display: block;
   color: #555555;
   font-weight: 400;
@@ -225,20 +219,20 @@ footer nav{
   margin-top: -0.5px;
 }
 
-body {
+body{
   margin: 0;
   min-width: 1440px;
   font-family:'Inter', sans-serif;
-  & ul {
+  & ul{
     list-style-type: none;
     display: flex;
     margin: 0;
     padding: 0;
   }
-  & li {
+  & li{
     display: flex;
     flex-direction: column;
-    & h3 {
+    & h3{
       color: #1c1c1c;
       font-weight: 600;
       font-size: 18px;
@@ -246,7 +240,7 @@ body {
       padding-top: 1.5px;
       margin-bottom: 17px;
     }
-    & p {
+    & p{
       color: #727272;
       font-weight: 400;
       font-size: 16px;
@@ -255,7 +249,7 @@ body {
       margin-top: -13px;
     }
   }
-  & button {
+  & button{
     padding: 16px 24px;
     color: #1c1c1c;
     background-color: #f4f4f4;
@@ -269,7 +263,7 @@ body {
   }
 }
 
-#body-div-banner {
+#body-div-banner{
   background-color: black;
   color: white;
   padding: 12px 64px;
@@ -284,7 +278,7 @@ body {
   margin-right: -7px;
 }
 
-#body-div-banner svg {
+#body-div-banner svg{
   margin-left: 18px;
   transition: 0.2s ease;
 }
@@ -295,13 +289,13 @@ body {
   margin: auto 0;
 }
 
-.header-div-profile {
+.header-div-profile{
   display: flex;
   padding-bottom: 5px;
   margin-left: 17px;
 }
 
-#user svg {
+#user svg{
   margin-top: 1px;
   padding: 12px 18px;
   border: 2px solid;
@@ -310,19 +304,18 @@ body {
   transition: 0.2s ease;
 }
 
-#basket svg {
+#basket svg{
   padding: 0;
   padding-top: 5px;
   padding-left: 12px;
   margin-bottom: 4px;
   & :hover{
-  --basket-bg:white;
-  --basket-fg: #1c1c1c;
+    --basket-bg:white;
+    --basket-fg: #1c1c1c;
   }
 }
 
-#body-div-banner button:hover,
-.events button:hover{
+:is(#body-div-banner,.events) button:hover{
   filter: invert(100%);
 }
 
@@ -332,27 +325,23 @@ body {
 
 .menu-item-3,
 .new-items-item-3,
-.popular-item-3 {
+.popular-item-3{
   margin-right: 32px;
 }
 
 main .menu,
-.new-items ul,
-.popular ul,
-.promotion ul,
-.events ul,
-.institution ul {
+:is(.new-items,.popular,.promotion,.events,.institution) ul{
   margin-bottom: 29px;
 }
 
-.badge {
+.badge{
   position: absolute;
   width: 12%;
   top: 8px;
   right: 2.7%;
   border-radius: 8px;
 }
-.badge-front {
+.badge-front{
   position: absolute;
   width: 12%;
   top: 8px;
@@ -362,7 +351,7 @@ main .menu,
 
 .promotion-item-1,
 .events-item-1,
-.institution-item-1 {
+.institution-item-1{
   margin-right: 32px;
 }
 
@@ -373,7 +362,7 @@ main .menu,
 .event-discount,
 .soon,
 #complete,
-.open-hours {
+.open-hours{
   position: absolute;
   font-weight: 600;
   font-size: 14px;
@@ -381,45 +370,48 @@ main .menu,
   padding: 8px;
   border-radius: 8px;
 }
+
 .discount,
 .event-date,
-.time-left {
+.time-left{
   top: 32px;
   left: 5%;
   color: white;
   background-color: #00000099;
 }
+
 .time-left{
   left:32px;
   letter-spacing: 0.01em;
 }
 
 .event-time,
-.event-discount {
+.event-discount{
   top: 32px;
   left: 126px;
   color: white;
   background-color: #00000099;
 }
-.event-discount {
+
+.event-discount{
   left: 124px;
 }
 
-.soon {
+.soon{
   top: 32px;
   right: 5%;
   color: #1c1c1c;
   background-color: #fedd2c;
 }
 
-#complete {
+#complete{
   top: 9%;
   right: 5%;
   color: white;
   background-color: #727272;
 }
 
-.open-hours {
+.open-hours{
   top: 32px;
   left: 218px;
   color: white;
@@ -427,7 +419,7 @@ main .menu,
   letter-spacing: 0.005em;
 }
 
-.events button {
+.events button{
   color: #1c1c1c;
   background-color: #FFFFFF;
   border: 2px solid #1c1c1c;
@@ -438,7 +430,7 @@ main .menu,
   transition: 0.2s ease;
 }
 
-.promotion {
+.promotion{
   margin-top: 3px;
   & p {
     padding-bottom: 15px;
@@ -476,19 +468,19 @@ main .menu,
   letter-spacing: 0em;
 }
 
-.events {
+.events{
   margin-top: 2.5px;
+  & p{
+    position: absolute;
+    bottom: 0.06em;
+    left: 0.9em;
+    color: white;
+    font-weight: 600;
+    font-size: 34px;
+    line-height: 32px;
+  }
 }
 
-.events p{
-  position: absolute;
-  bottom: 0.06em;
-  left: 0.9em;
-  color: white;
-  font-weight: 600;
-  font-size: 34px;
-  line-height: 32px;
-}
 .events-item-1 p{
   letter-spacing: -1.06px;
 }
@@ -496,15 +488,15 @@ main .menu,
   letter-spacing: -1.3px;
 }
 
-.institution {
+.institution{
   margin-top: 30px;
   margin-bottom: 1px;
 
-  & ul {
+  & ul{
     margin-top: 1px;
   }
 
-  & p {
+  & p{
     position: absolute;
     bottom: 0;
     left: 32px;
@@ -535,7 +527,7 @@ main .menu,
   letter-spacing: 0;
 }
 
-.visually-hidden {
+.visually-hidden{
   position: absolute;
   width: 1px;
   height: 1px;
@@ -547,22 +539,22 @@ main .menu,
   border: 0;
 }
 
-footer {
+footer{
   background-color: #1c1c1c;
   color: white;
   margin-top: -1px;
   padding-top: 0px;
 
-  & .call {
-  padding: 0;
-  margin: 0;
+  & .call{
+    padding: 0;
+    margin: 0;
   }
 
-  & .container {
-  flex-direction: column;
-  gap: 32px;
-  padding-top: 35px;
-  padding-bottom: 20px;
+  & .container{
+    flex-direction: column;
+    gap: 32px;
+    padding-top: 35px;
+    padding-bottom: 20px;
   }
 
   & .number{
@@ -588,7 +580,7 @@ footer {
       color: #f4f4f4;
       transition: 0.2s ease;
     }
-    &:hover {
+    &:hover{
       color: #a6a6a6;
     }
     & ul{
@@ -596,17 +588,17 @@ footer {
     }
   } 
 
-  & .logo {
-  color:#FFFFFF;
-  display: flex;
-  align-self: center;
-  margin-top:-2px;
-  transition: 0.2s ease;
+  & .logo{
+    color:#FFFFFF;
+    display: flex;
+    align-self: center;
+    margin-top:-2px;
+    transition: 0.2s ease;
     &:hover{
       color:#a6a6a6;
     }
   }
-  & .time {
+  & .time{
     color: #a6a6a6;
     font-weight: 400;
     font-size: 14px;
@@ -616,13 +608,12 @@ footer {
 
 .footer-row-one,
 .footer-row-two,
-.footer-row-three {
+.footer-row-three{
   display: flex;
   justify-content: space-between;
 }
 
-header nav :hover,
-header .number:hover {
+header :is(nav :hover,.number:hover) {
   color: #1C1C1C;
 }
 
@@ -637,7 +628,7 @@ header .number:hover {
   }
 }
 
-.footer-div-social svg:hover {
+.footer-div-social svg:hover{
   color: #ffffff;
 }
 .footer-div-payment svg{
@@ -646,46 +637,43 @@ header .number:hover {
 }
 
 .footer-div-store{
-  & a {
-  color: #a6a6a6;
+  & a{
+    color: #a6a6a6;
   }
 
-  & svg {
-  --triangle-opacity: 0.5;
-  transition: 0.2s ease;
-    & :hover {
-      color: white;
-      --triangle-opacity: 1;
-    } 
+  & svg{
+    --triangle-opacity: 0.5;
+    transition: 0.2s ease;
+      & :hover{
+        color: white;
+        --triangle-opacity: 1;
+      } 
   }
 
 } 
 
 .footer-row-three,
-#last-line {
+#last-line{
   color: #a6a6a6;
   font-weight: 400;
   font-size: 14px;
   line-height: 20px;
 }
 
-.text {
+.text{
   display: flex;
   align-items: center;
-  
-  & a {
+  & a{
   transition: 0.2s ease;
   text-decoration: none;
   color: #a6a6a6;
-
-    &:hover {
+    &:hover{
       color: white;
     }
-
   }
 
-  #middle {
-  margin: 0 16px;
+  & #middle{
+    margin: 0 16px;
   }
 }
 
@@ -697,10 +685,9 @@ hr{
   margin-bottom: -17px;
 }
 
-#last-line {
+#last-line{
   text-align: center;
   padding-top: 3px;
-  
   & a {
   color: #a6a6a6;
   transition: 0.2s ease;
@@ -708,7 +695,6 @@ hr{
       color: white;
     }
   }
-
 }
 
 
